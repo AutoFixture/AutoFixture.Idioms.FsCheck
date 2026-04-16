@@ -5,7 +5,7 @@
   <Import Project="..\..\Common.Test.xUnit.props" />
 
   <PropertyGroup>
-    <TargetFrameworks>net462;net48;net5.0;net6.0</TargetFrameworks>
+    <TargetFrameworks>net462;net48;net6.0</TargetFrameworks>
     <AssemblyTitle>AutoFixture.Idioms.FsCheckUnitTest</AssemblyTitle>
     <AssemblyName>AutoFixture.Idioms.FsCheckUnitTest</AssemblyName>
     <RootNamespace>AutoFixture.Idioms.FsCheckUnitTest</RootNamespace>
@@ -27,8 +27,6 @@
         <PackageReference Include="Unquote" Version="5.0.0" />
         <PackageReference Include="FSharp.Core" Version="[4.7.2]" PrivateAssets="All" />
 
-        <ProjectReference Include="..\AutoFixture\AutoFixture.csproj" />
-        <ProjectReference Include="..\Idioms\Idioms.csproj" />
         <ProjectReference Include="..\Idioms.FsCheck\Idioms.FsCheck.fsproj" />
       </ItemGroup>
     </When>
@@ -38,8 +36,6 @@
         <PackageReference Include="Unquote" Version="5.0.0" SkipGetTargetFrameworkProperties="true" SetTargetFramework="TargetFramework=netstandard2.0" />
         <PackageReference Include="FSharp.Core" Version="[5.0.2]" PrivateAssets="All" />
 
-        <ProjectReference Include="..\AutoFixture\AutoFixture.csproj" SkipGetTargetFrameworkProperties="true" SetTargetFramework="TargetFramework=netstandard2.0" />
-        <ProjectReference Include="..\Idioms\Idioms.csproj" SkipGetTargetFrameworkProperties="true" SetTargetFramework="TargetFramework=netstandard2.0" />
         <ProjectReference Include="..\Idioms.FsCheck\Idioms.FsCheck.fsproj" SkipGetTargetFrameworkProperties="true" SetTargetFramework="TargetFramework=netstandard2.0" />
       </ItemGroup>
     </When>
@@ -49,8 +45,6 @@
         <PackageReference Include="Unquote" Version="5.0.0" />
         <PackageReference Include="FSharp.Core" Version="[5.0.2]" PrivateAssets="All" />
 
-        <ProjectReference Include="..\AutoFixture\AutoFixture.csproj" />
-        <ProjectReference Include="..\Idioms\Idioms.csproj" />
         <ProjectReference Include="..\Idioms.FsCheck\Idioms.FsCheck.fsproj" />
       </ItemGroup>
     </Otherwise>
